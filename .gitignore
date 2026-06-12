@@ -1,0 +1,14 @@
+# Python bytecode & cache
+__pycache__/
+
+# Environments
+.venv/
+
+
+# Ignore your source and processed video files
+data/*.mp4
+data/*.png
+
+# Ignore your heavy model weight files
+models/*.pt
+*.pt

@@ -1,0 +1,9 @@
+numpy
+opencv-python
+ultralytics
+supervision
+scikit-learn
+matplotlib
+pytest
+pathlib
+dataclasses
